@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Priya Sharma",
+    "skills": [
+        "Python",
+        "Data Analysis",
+        "Excel"
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "M.Sc Data Science"
+    ],
+    "strengths": [
+        "Has listed skills: Python, Data Analysis, Excel"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Skills: Python, Data Analysis, Excel"
+        },
+        {
+            "skill": "Data Analysis",
+            "evidence": "Skills: Python, Data Analysis, Excel"
+        },
+        {
+            "skill": "Excel",
+            "evidence": "Skills: Python, Data Analysis, Excel"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Karthik S",
+    "skills": [
+        "Python",
+        "Deep Learning",
+        "NLP"
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "M.Tech AI"
+    ],
+    "strengths": [
+        "Has listed skills: Python, Deep Learning, NLP"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Skills: Python, Deep Learning, NLP"
+        },
+        {
+            "skill": "Deep Learning",
+            "evidence": "Skills: Python, Deep Learning, NLP"
+        },
+        {
+            "skill": "NLP",
+            "evidence": "Skills: Python, Deep Learning, NLP"
+        }
+    ]
+}

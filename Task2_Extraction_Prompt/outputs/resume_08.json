@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Anitha M",
+    "skills": [
+        "Cloud Computing",
+        "AWS",
+        "Docker"
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "B.Tech IT"
+    ],
+    "strengths": [
+        "Has listed skills: Cloud Computing, AWS, Docker"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "Cloud Computing",
+            "evidence": "Skills: Cloud Computing, AWS, Docker"
+        },
+        {
+            "skill": "AWS",
+            "evidence": "Skills: Cloud Computing, AWS, Docker"
+        },
+        {
+            "skill": "Docker",
+            "evidence": "Skills: Cloud Computing, AWS, Docker"
+        }
+    ]
+}

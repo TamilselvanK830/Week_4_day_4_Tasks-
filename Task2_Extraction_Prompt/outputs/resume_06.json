@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Meena R",
+    "skills": [
+        "SQL",
+        "Power BI",
+        "Tableau"
+    ],
+    "years_of_experience": 2,
+    "education": [
+        "MBA"
+    ],
+    "strengths": [
+        "Has listed skills: SQL, Power BI, Tableau"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "SQL",
+            "evidence": "Skills: SQL, Power BI, Tableau"
+        },
+        {
+            "skill": "Power BI",
+            "evidence": "Skills: SQL, Power BI, Tableau"
+        },
+        {
+            "skill": "Tableau",
+            "evidence": "Skills: SQL, Power BI, Tableau"
+        }
+    ]
+}
