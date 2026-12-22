@@ -1,0 +1,5 @@
+Name: Karthik S
+Skills: Python, Deep Learning, NLP
+Experience: 3 years
+Education: M.Tech AI
+Email: karthik@example.com

@@ -1,0 +1,5 @@
+Name: Meena R
+Skills: SQL, Power BI, Tableau
+Experience: 2 years
+Education: MBA
+Email: meena@example.com

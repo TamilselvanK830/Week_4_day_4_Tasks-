@@ -1,0 +1,5 @@
+Name: Vijay Kumar
+Skills: C++, Python, Algorithms
+Experience: 5 years
+Education: B.E IT
+Email: vijay@example.com
