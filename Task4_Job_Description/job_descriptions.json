@@ -1,0 +1,23 @@
+
+{
+    "Python Developer": {
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Git",
+            "FastAPI",
+            "Machine Learning"
+        ],
+        "description": "Looking for a Python Developer with programming, database, API development and machine learning skills."
+    },
+    "Data Analyst": {
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Excel",
+            "Power BI",
+            "Statistics"
+        ],
+        "description": "Looking for a Data Analyst with SQL, Python, spreadsheet, visualization and statistical analysis skills."
+    }
+}
