@@ -1,18 +1,12 @@
-
 import os
 import re
 import json
 import pymupdf
 
-# Resume folder
 resume_folder = "../Task1_Resume_Input/data/resumes"
-
-# Output folder
 output_folder = "outputs"
 os.makedirs(output_folder, exist_ok=True)
 
-
-# Read PDF and TXT files
 def read_resume(path):
 
     if path.endswith(".pdf"):
@@ -107,8 +101,6 @@ def extract_resume(text):
 
     return result
 
-
-# Process all resumes
 print("=" * 60)
 print("AI RESUME ANALYZER - EXTRACTION RESULTS")
 print("=" * 60)
@@ -136,6 +128,3 @@ for filename in sorted(os.listdir(resume_folder)):
 
     except Exception as error:
         print(filename, "- Error:", error)
-
-print("=" * 60)
-print("Extraction completed!")
