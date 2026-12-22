@@ -1,0 +1,35 @@
+{
+    "candidate_name": "Divya Raj",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+    ],
+    "years_of_experience": 2,
+    "education": [
+        "BCA"
+    ],
+    "strengths": [
+        "Has listed skills: HTML, CSS, JavaScript, React"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "HTML",
+            "evidence": "Skills: HTML, CSS, JavaScript, React"
+        },
+        {
+            "skill": "CSS",
+            "evidence": "Skills: HTML, CSS, JavaScript, React"
+        },
+        {
+            "skill": "JavaScript",
+            "evidence": "Skills: HTML, CSS, JavaScript, React"
+        },
+        {
+            "skill": "React",
+            "evidence": "Skills: HTML, CSS, JavaScript, React"
+        }
+    ]
+}

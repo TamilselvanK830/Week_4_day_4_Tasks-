@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Rahul Kumar",
+    "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL"
+    ],
+    "years_of_experience": 4,
+    "education": [
+        "B.E Computer Science"
+    ],
+    "strengths": [
+        "Has listed skills: Java, Spring Boot, SQL"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "Java",
+            "evidence": "Skills: Java, Spring Boot, SQL"
+        },
+        {
+            "skill": "Spring Boot",
+            "evidence": "Skills: Java, Spring Boot, SQL"
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Skills: Java, Spring Boot, SQL"
+        }
+    ]
+}

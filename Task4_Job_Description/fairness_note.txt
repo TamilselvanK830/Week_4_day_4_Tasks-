@@ -1,0 +1,4 @@
+1. Automated resume scoring may unfairly favour candidates from certain educational or professional backgrounds.
+2. Candidates may be disadvantaged when their skills are described using different words.
+3. The scoring system may overlook transferable skills, career breaks and valuable personal experience.
+4. A human recruiter should review the original resume, verify the evidence and make the final hiring decision.

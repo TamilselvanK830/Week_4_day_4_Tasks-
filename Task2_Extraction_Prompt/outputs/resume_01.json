@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Arun Kumar",
+    "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL"
+    ],
+    "years_of_experience": 2,
+    "education": [
+        "B.Tech Computer Science"
+    ],
+    "strengths": [
+        "Has listed skills: Python, Machine Learning, SQL"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Skills: Python, Machine Learning, SQL"
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Skills: Python, Machine Learning, SQL"
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Skills: Python, Machine Learning, SQL"
+        }
+    ]
+}

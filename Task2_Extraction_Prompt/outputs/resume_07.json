@@ -1,0 +1,30 @@
+{
+    "candidate_name": "Vijay Kumar",
+    "skills": [
+        "C++",
+        "Python",
+        "Algorithms"
+    ],
+    "years_of_experience": 5,
+    "education": [
+        "B.E IT"
+    ],
+    "strengths": [
+        "Has listed skills: C++, Python, Algorithms"
+    ],
+    "gaps": [],
+    "skills_evidence": [
+        {
+            "skill": "C++",
+            "evidence": "Skills: C++, Python, Algorithms"
+        },
+        {
+            "skill": "Python",
+            "evidence": "Skills: C++, Python, Algorithms"
+        },
+        {
+            "skill": "Algorithms",
+            "evidence": "Skills: C++, Python, Algorithms"
+        }
+    ]
+}

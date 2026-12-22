@@ -1,0 +1,17 @@
+job,rank,candidate,score,skill_match_score,keyword_match_score,score_difference,matched_skills,missing_skills,reasoning
+Python Developer,1,resume_01,60.0,60.0,60.0,0.0,"Python, SQL, Machine Learning","Git, FastAPI",Matched 3 out of 5 required skills.
+Python Developer,2,resume_02,20.0,20.0,20.0,0.0,Python,"SQL, Git, FastAPI, Machine Learning",Matched 1 out of 5 required skills.
+Python Developer,3,resume_03,20.0,20.0,20.0,0.0,SQL,"Python, Git, FastAPI, Machine Learning",Matched 1 out of 5 required skills.
+Python Developer,4,resume_05,20.0,20.0,20.0,0.0,Python,"SQL, Git, FastAPI, Machine Learning",Matched 1 out of 5 required skills.
+Python Developer,5,resume_06,20.0,20.0,20.0,0.0,SQL,"Python, Git, FastAPI, Machine Learning",Matched 1 out of 5 required skills.
+Python Developer,6,resume_07,20.0,20.0,20.0,0.0,Python,"SQL, Git, FastAPI, Machine Learning",Matched 1 out of 5 required skills.
+Python Developer,7,resume_04,0.0,0.0,0.0,0.0,,"Python, SQL, Git, FastAPI, Machine Learning",Matched 0 out of 5 required skills.
+Python Developer,8,resume_08,0.0,0.0,0.0,0.0,,"Python, SQL, Git, FastAPI, Machine Learning",Matched 0 out of 5 required skills.
+Data Analyst,1,resume_01,40.0,40.0,40.0,0.0,"SQL, Python","Excel, Power BI, Statistics",Matched 2 out of 5 required skills.
+Data Analyst,2,resume_02,40.0,40.0,40.0,0.0,"Python, Excel","SQL, Power BI, Statistics",Matched 2 out of 5 required skills.
+Data Analyst,3,resume_06,40.0,40.0,40.0,0.0,"SQL, Power BI","Python, Excel, Statistics",Matched 2 out of 5 required skills.
+Data Analyst,4,resume_03,20.0,20.0,20.0,0.0,SQL,"Python, Excel, Power BI, Statistics",Matched 1 out of 5 required skills.
+Data Analyst,5,resume_05,20.0,20.0,20.0,0.0,Python,"SQL, Excel, Power BI, Statistics",Matched 1 out of 5 required skills.
+Data Analyst,6,resume_07,20.0,20.0,20.0,0.0,Python,"SQL, Excel, Power BI, Statistics",Matched 1 out of 5 required skills.
+Data Analyst,7,resume_04,0.0,0.0,0.0,0.0,,"SQL, Python, Excel, Power BI, Statistics",Matched 0 out of 5 required skills.
+Data Analyst,8,resume_08,0.0,0.0,0.0,0.0,,"SQL, Python, Excel, Power BI, Statistics",Matched 0 out of 5 required skills.
